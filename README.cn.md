@@ -48,22 +48,22 @@ x install tilt
 
 ## 流行度
 
-- **Star**: 10,149 · **Fork**: 427 · **开放 issue**: 1,597 · **贡献者**: 122
+- **Star**: 10,155 · **Fork**: 428 · **开放 issue**: 1,597 · **贡献者**: 122
 
 ## 累计统计
 
-- **发布数**: 267 · **已合并 PR**: 4972 · **开放 PR**: 17 · **已关闭 issue**: 1103 · **开放 issue**: 494 · **提交数**: 5138
+- **发布数**: 267 · **已合并 PR**: 4972 · **开放 PR**: 18 · **已关闭 issue**: 1103 · **开放 issue**: 494 · **提交数**: 5138
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 15 | 7 | 3 | 1 | 16 |
-| last60d | 2026-10-01 | 2 | 26 | 9 | 4 | 2 | 29 |
-| 90d | 2026-09-01 | 2 | 33 | 10 | 5 | 2 | 38 |
-| last180d | 2026-06-03 | 6 | 74 | 14 | 11 | 5 | 88 |
-| 360d | 2025-12-05 | 12 | 157 | 17 | 33 | 7 | 169 |
-| last720d | 2024-12-10 | 23 | 235 | 17 | 81 | 43 | 258 |
+| 30d | 2026-11-01 | 1 | 15 | 8 | 3 | 1 | 16 |
+| last60d | 2026-10-02 | 1 | 25 | 10 | 4 | 2 | 29 |
+| 90d | 2026-09-02 | 2 | 33 | 11 | 5 | 2 | 38 |
+| last180d | 2026-06-04 | 6 | 74 | 15 | 11 | 5 | 88 |
+| 360d | 2025-12-06 | 12 | 157 | 18 | 33 | 7 | 169 |
+| last720d | 2024-12-11 | 23 | 235 | 18 | 81 | 43 | 258 |
 
 ## Release 资产
 
@@ -80,6 +80,15 @@ x install tilt
 | [tilt.0.37.9.web-assets.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.web-assets.tar.gz) | 1.2 MiB | `native/unknown` |
 | [tilt.0.37.9.windows.x86_64.zip](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.windows.x86_64.zip) | 32.3 MiB | `native/win/x64` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/tilt) 上共有 **15** 个发行版报告此项目。**3** 个 ✅ 已是最新上游版本，**10** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Homebrew | `0.37.9` | ✅ latest |
+| Nix unstable | `0.37.7` | ⚠️ outdated |
+
 ## 改进这些数据
 
 tilt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `tilt` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -89,4 +98,4 @@ tilt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:19:23Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T16:16:53Z._
