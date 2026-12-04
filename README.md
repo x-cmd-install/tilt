@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 18 | 9 | 3 | 1 | 19 |
-| last60d | 2026-10-03 | 1 | 28 | 11 | 4 | 2 | 32 |
-| 90d | 2026-09-03 | 2 | 36 | 12 | 5 | 2 | 41 |
-| last180d | 2026-06-05 | 6 | 77 | 16 | 11 | 5 | 91 |
-| 360d | 2025-12-07 | 12 | 160 | 19 | 33 | 7 | 172 |
-| last720d | 2024-12-12 | 23 | 236 | 19 | 81 | 42 | 261 |
+| 30d | 2026-11-04 | 1 | 15 | 9 | 3 | 1 | 19 |
+| last60d | 2026-10-05 | 1 | 28 | 11 | 4 | 2 | 32 |
+| 90d | 2026-09-05 | 2 | 36 | 12 | 5 | 2 | 41 |
+| last180d | 2026-06-07 | 6 | 77 | 16 | 11 | 5 | 91 |
+| 360d | 2025-12-09 | 12 | 160 | 19 | 33 | 7 | 172 |
+| last720d | 2024-12-14 | 23 | 236 | 19 | 81 | 42 | 260 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:57:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:06:53Z._
