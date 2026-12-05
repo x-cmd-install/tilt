@@ -14,13 +14,13 @@ x install tilt
 
 ## 代码洞察
 
-合计: **2,031,363** 行代码（覆盖前 5 种语言、共 **10172** 个文件）。
+合计: **2,030,036** 行代码（覆盖前 5 种语言、共 **10164** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 1,879,422 | 464,967 | 242,354 | 9879 |
+| Go | 1,878,522 | 464,647 | 242,176 | 9874 |
 | C | 59,343 | 457 | 708 | 15 |
-| Tsx | 22,830 | 924 | 2,310 | 137 |
+| Tsx | 22,476 | 916 | 2,269 | 134 |
 | Yaml | 17,558 | 96 | 103 | 66 |
 | AssemblyGAS | 15,228 | 1,383 | 3,187 | 75 |
 
@@ -42,43 +42,43 @@ x install tilt
 
 ## 发布
 
-- **最新版本**: `v0.37.9` (2026-11-14)
-- **最近提交**: 2026-12-01
+- **最新版本**: `v0.38.0` (2026-12-05)
+- **最近提交**: 2026-12-05
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 10,157 · **Fork**: 428 · **开放 issue**: 1,597 · **贡献者**: 122
+- **Star**: 10,159 · **Fork**: 428 · **开放 issue**: 1,597 · **贡献者**: 122
 
 ## 累计统计
 
-- **发布数**: 267 · **已合并 PR**: 4975 · **开放 PR**: 19 · **已关闭 issue**: 1103 · **开放 issue**: 494 · **提交数**: 5141
+- **发布数**: 268 · **已合并 PR**: 4979 · **开放 PR**: 19 · **已关闭 issue**: 1103 · **开放 issue**: 494 · **提交数**: 5146
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 1 | 15 | 9 | 3 | 1 | 19 |
-| last60d | 2026-10-05 | 1 | 28 | 11 | 4 | 2 | 32 |
-| 90d | 2026-09-05 | 2 | 36 | 12 | 5 | 2 | 41 |
-| last180d | 2026-06-07 | 6 | 77 | 16 | 11 | 5 | 91 |
-| 360d | 2025-12-09 | 12 | 160 | 19 | 33 | 7 | 172 |
-| last720d | 2024-12-14 | 23 | 236 | 19 | 81 | 42 | 260 |
+| 30d | 2026-11-05 | 2 | 19 | 9 | 3 | 1 | 24 |
+| last60d | 2026-10-06 | 2 | 32 | 11 | 4 | 2 | 37 |
+| 90d | 2026-09-06 | 3 | 40 | 12 | 5 | 2 | 46 |
+| last180d | 2026-06-08 | 7 | 81 | 16 | 11 | 5 | 96 |
+| 360d | 2025-12-10 | 13 | 164 | 19 | 32 | 7 | 177 |
+| last720d | 2024-12-15 | 24 | 240 | 19 | 81 | 42 | 265 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/checksums.txt) | 883 B | `other` |
-| [tilt.0.37.9.linux-alpine.arm64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux-alpine.arm64.tar.gz) | 29.6 MiB | `native/linux/arm64` |
-| [tilt.0.37.9.linux-alpine.x86_64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux-alpine.x86_64.tar.gz) | 32.9 MiB | `native/linux/x64` |
-| [tilt.0.37.9.linux.arm.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux.arm.tar.gz) | 39.2 MiB | `native/linux/arm` |
-| [tilt.0.37.9.linux.arm64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux.arm64.tar.gz) | 38.0 MiB | `native/linux/arm64` |
-| [tilt.0.37.9.linux.x86_64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.linux.x86_64.tar.gz) | 41.3 MiB | `native/linux/x64` |
-| [tilt.0.37.9.mac.arm64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.mac.arm64.tar.gz) | 32.8 MiB | `native/linux/arm64` |
-| [tilt.0.37.9.mac.x86_64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.mac.x86_64.tar.gz) | 35.1 MiB | `native/linux/x64` |
-| [tilt.0.37.9.web-assets.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.web-assets.tar.gz) | 1.2 MiB | `native/unknown` |
-| [tilt.0.37.9.windows.x86_64.zip](https://github.com/tilt-dev/tilt/releases/download/v0.37.9/tilt.0.37.9.windows.x86_64.zip) | 32.3 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/checksums.txt) | 883 B | `other` |
+| [tilt.0.38.0.linux-alpine.arm64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux-alpine.arm64.tar.gz) | 29.5 MiB | `native/linux/arm64` |
+| [tilt.0.38.0.linux-alpine.x86_64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux-alpine.x86_64.tar.gz) | 32.7 MiB | `native/linux/x64` |
+| [tilt.0.38.0.linux.arm.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.arm.tar.gz) | 39.0 MiB | `native/linux/arm` |
+| [tilt.0.38.0.linux.arm64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.arm64.tar.gz) | 37.9 MiB | `native/linux/arm64` |
+| [tilt.0.38.0.linux.x86_64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.x86_64.tar.gz) | 41.2 MiB | `native/linux/x64` |
+| [tilt.0.38.0.mac.arm64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.arm64.tar.gz) | 32.7 MiB | `native/linux/arm64` |
+| [tilt.0.38.0.mac.x86_64.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.x86_64.tar.gz) | 35.0 MiB | `native/linux/x64` |
+| [tilt.0.38.0.web-assets.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.web-assets.tar.gz) | 1.2 MiB | `native/unknown` |
+| [tilt.0.38.0.windows.x86_64.zip](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.windows.x86_64.zip) | 32.2 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ tilt 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T01:06:54Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:49:06Z._
