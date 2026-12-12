@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,169 · **Forks**: 429 · **Open issues**: 1,597 · **Contributors**: 121
+- **Stars**: 10,168 · **Forks**: 429 · **Open issues**: 1,597 · **Contributors**: 121
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 2 | 18 | 9 | 2 | 1 | 24 |
-| last60d | 2026-10-12 | 2 | 33 | 10 | 4 | 2 | 33 |
-| 90d | 2026-09-12 | 3 | 40 | 12 | 5 | 2 | 46 |
-| last180d | 2026-06-14 | 7 | 81 | 16 | 11 | 5 | 90 |
-| 360d | 2025-12-16 | 13 | 164 | 19 | 32 | 7 | 176 |
-| last720d | 2024-12-21 | 24 | 241 | 19 | 81 | 41 | 266 |
+| 30d | 2026-11-12 | 2 | 18 | 9 | 2 | 1 | 24 |
+| last60d | 2026-10-13 | 2 | 28 | 9 | 4 | 1 | 33 |
+| 90d | 2026-09-13 | 3 | 40 | 12 | 5 | 2 | 46 |
+| last180d | 2026-06-15 | 7 | 77 | 16 | 11 | 5 | 90 |
+| 360d | 2025-12-17 | 13 | 163 | 19 | 32 | 7 | 176 |
+| last720d | 2024-12-22 | 24 | 241 | 19 | 81 | 41 | 266 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:12:38Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:41:31Z._
