@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 883,
       "digest": "sha256:be326145e23eee317879aa295597b8ed8e630576c983bb2ee968e2ebc2e958ba",
-      "download_count": 856,
+      "download_count": 1158,
       "created_at": "2026-12-05T03:49:12Z",
       "updated_at": "2026-12-05T03:49:12Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 30955734,
       "digest": "sha256:21c3e18a3bd5bb90288291c98b7fc95fdae32a9e2e4d146b0bd75ac288c09fa2",
-      "download_count": 67,
+      "download_count": 69,
       "created_at": "2026-12-05T03:49:10Z",
       "updated_at": "2026-12-05T03:49:11Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux-alpine.arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 34320736,
       "digest": "sha256:213747494747ebd0ef5627546a7f3de4de0225ebc938b9b933e256d9fa5d4a60",
-      "download_count": 75,
+      "download_count": 167,
       "created_at": "2026-12-05T03:49:10Z",
       "updated_at": "2026-12-05T03:49:12Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux-alpine.x86_64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 39719893,
       "digest": "sha256:73d77eb5f1a3e7677006c2e624c0373585840d306c4c0f84d5d054c174306952",
-      "download_count": 3641,
+      "download_count": 3835,
       "created_at": "2026-12-05T03:49:08Z",
       "updated_at": "2026-12-05T03:49:10Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.arm64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 43195089,
       "digest": "sha256:678bb3fbe9fe4ce6a62f67fd7c560cdc661b324a72e82cfd57e2e9b20ff03261",
-      "download_count": 24544,
+      "download_count": 27773,
       "created_at": "2026-12-05T03:49:11Z",
       "updated_at": "2026-12-05T03:49:13Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.linux.x86_64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 34251283,
       "digest": "sha256:593af4077e82f6bebdce0a4ab2aef6b809f1c4103993b6b0bd561b013be6b7e3",
-      "download_count": 1235,
+      "download_count": 1330,
       "created_at": "2026-12-05T03:49:08Z",
       "updated_at": "2026-12-05T03:49:10Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.arm64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 36723279,
       "digest": "sha256:e27349c32b302988245bf3ab75682566cd1cd51eaa6b2dd507220040e30be1ca",
-      "download_count": 55,
+      "download_count": 58,
       "created_at": "2026-12-05T03:49:08Z",
       "updated_at": "2026-12-05T03:49:10Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.mac.x86_64.tar.gz"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 33726460,
       "digest": "sha256:b69ff608818510f3a337a91ce96d0d111173e2257d954ca3b66e7ceea4a1e5da",
-      "download_count": 427,
+      "download_count": 458,
       "created_at": "2026-12-05T03:49:10Z",
       "updated_at": "2026-12-05T03:49:11Z",
       "browser_download_url": "https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.windows.x86_64.zip"
