@@ -1,21 +1,30 @@
-- repo: pkgsrc_current
-  srcname: devel/tilt
+- repo: chocolatey
   binname: tilt
-  visiblename: devel/tilt
-  version: 0.36.3
-  origversion: 0.36.3nb13
-  status: outdated
-  summary: Microservice development environment tool
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
+  visiblename: Tilt
+  version: 0.38.0
+  origversion: null
+  status: newest
+  summary: Kubernetes for Prod, Tilt for Dev
+- repo: homebrew
+  srcname: tilt
+  visiblename: tilt
+  version: 0.38.0
+  origversion: null
+  status: newest
+  summary: Define your dev environment as code. For microservice apps on Kubernetes
+- repo: homebrew
+  srcname: tilt
+  visiblename: tilt
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Define your dev environment as code. For microservice apps on Kubernetes
 - repo: aur
   srcname: tilt-bin
   binname: tilt-bin
   visiblename: tilt-bin
-  version: 0.37.9
-  origversion: 0.37.9-1
+  version: 0.38.0
+  origversion: 0.38.0-1
   status: newest
   summary: Local Kubernetes development with no stress
   maintainers:
@@ -32,27 +41,6 @@
   summary: An easy and simple tool implemented in Python for ip reconnaissance, with reverse ip lookup.
   licenses:
     - MIT
-- repo: chocolatey
-  binname: tilt
-  visiblename: Tilt
-  version: 0.37.9
-  origversion: null
-  status: newest
-  summary: Kubernetes for Prod, Tilt for Dev
-- repo: homebrew
-  srcname: tilt
-  visiblename: tilt
-  version: 0.37.9
-  origversion: null
-  status: newest
-  summary: Define your dev environment as code. For microservice apps on Kubernetes
-- repo: homebrew
-  srcname: tilt
-  visiblename: tilt
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Define your dev environment as code. For microservice apps on Kubernetes
 - repo: macports
   srcname: devel/tilt
   binname: tilt
@@ -124,6 +112,18 @@
     - zacharyarnaise@github
   licenses:
     - Apache-2.0
+- repo: nix_stable_26_11
+  srcname: tilt
+  visiblename: tilt
+  version: 0.37.7
+  origversion: null
+  status: outdated
+  summary: Local development tool to manage your developer instance when your team deploys to Kubernetes in production
+  maintainers:
+    - anton.dessiatov@gmail.com
+    - zacharyarnaise@github
+  licenses:
+    - Apache-2.0
 - repo: nix_unstable
   srcname: tilt
   visiblename: tilt
@@ -153,7 +153,19 @@
   binname: tilt
   visiblename: devel/tilt
   version: 0.36.3
-  origversion: 0.36.3nb12
+  origversion: 0.36.3nb13
+  status: outdated
+  summary: Microservice development environment tool
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_current
+  srcname: devel/tilt
+  binname: tilt
+  visiblename: devel/tilt
+  version: 0.36.3
+  origversion: 0.36.3nb14
   status: outdated
   summary: Microservice development environment tool
   maintainers:
