@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 16 | 12 | 0 | 1 | 19 |
-| last60d | 2026-10-21 | 2 | 24 | 12 | 3 | 2 | 30 |
-| 90d | 2026-09-21 | 3 | 38 | 15 | 4 | 3 | 44 |
-| last180d | 2026-06-23 | 6 | 74 | 18 | 11 | 6 | 87 |
-| 360d | 2025-12-25 | 13 | 163 | 22 | 30 | 8 | 176 |
-| last720d | 2024-12-30 | 24 | 241 | 22 | 81 | 42 | 266 |
+| 30d | 2026-11-21 | 1 | 16 | 12 | 0 | 1 | 10 |
+| last60d | 2026-10-22 | 2 | 23 | 12 | 3 | 2 | 28 |
+| 90d | 2026-09-22 | 3 | 38 | 15 | 4 | 3 | 44 |
+| last180d | 2026-06-24 | 6 | 74 | 18 | 11 | 6 | 87 |
+| 360d | 2025-12-26 | 13 | 163 | 22 | 30 | 8 | 176 |
+| last720d | 2024-12-31 | 24 | 241 | 22 | 81 | 42 | 266 |
 
 ## Release assets
 
@@ -80,6 +80,15 @@ Lowest-scoring checks:
 | [tilt.0.38.0.web-assets.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.web-assets.tar.gz) | 1.2 MiB | `native/unknown` |
 | [tilt.0.38.0.windows.x86_64.zip](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.windows.x86_64.zip) | 32.2 MiB | `native/win/x64` |
 
+## Distribution status
+
+Reported by **16** distros on [repology.org](https://repology.org/project/tilt). **3** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.38.0` | ✅ latest |
+| Nix unstable | `0.37.7` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tilt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +98,4 @@ Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T05:00:51Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T05:38:15Z._
