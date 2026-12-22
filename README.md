@@ -14,15 +14,15 @@ x install tilt
 
 ## Code insight
 
-Total: **2,030,044** lines of code across **10164** files in the top 5 languages.
+Total: **2,035,536** lines of code across **10180** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 1,878,522 | 464,647 | 242,176 | 9874 |
+| Go | 1,880,665 | 465,463 | 242,490 | 9889 |
 | C | 59,343 | 457 | 708 | 15 |
 | Tsx | 22,476 | 916 | 2,269 | 134 |
-| Yaml | 17,558 | 96 | 103 | 66 |
-| AssemblyGAS | 15,228 | 1,383 | 3,187 | 75 |
+| AssemblyGAS | 18,557 | 1,821 | 3,553 | 76 |
+| Yaml | 17,562 | 96 | 103 | 66 |
 
 ## OpenSSF Scorecard
 
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.38.0` (2026-12-05)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-21
 - **Assets in release**: 10
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 268 · **Merged PRs**: 4980 · **Open PRs**: 22 · **Closed issues**: 1103 · **Open issues**: 495 · **Commits**: 5147
+- **Releases**: 268 · **Merged PRs**: 4984 · **Open PRs**: 20 · **Closed issues**: 1103 · **Open issues**: 495 · **Commits**: 5151
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 16 | 12 | 0 | 1 | 10 |
-| last60d | 2026-10-22 | 2 | 23 | 12 | 3 | 2 | 28 |
-| 90d | 2026-09-22 | 3 | 38 | 15 | 4 | 3 | 44 |
-| last180d | 2026-06-24 | 6 | 74 | 18 | 11 | 6 | 87 |
-| 360d | 2025-12-26 | 13 | 163 | 22 | 30 | 8 | 176 |
-| last720d | 2024-12-31 | 24 | 241 | 22 | 81 | 42 | 266 |
+| 30d | 2026-11-22 | 1 | 20 | 10 | 0 | 1 | 14 |
+| last60d | 2026-10-23 | 2 | 27 | 10 | 3 | 2 | 32 |
+| 90d | 2026-09-23 | 3 | 42 | 13 | 4 | 3 | 48 |
+| last180d | 2026-06-25 | 6 | 78 | 16 | 11 | 6 | 91 |
+| 360d | 2025-12-27 | 13 | 167 | 20 | 30 | 8 | 180 |
+| last720d | 2025-01-01 | 24 | 245 | 20 | 80 | 42 | 270 |
 
 ## Release assets
 
@@ -98,4 +98,4 @@ Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T05:38:15Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:50:30Z._
