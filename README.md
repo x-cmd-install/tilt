@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,170 · **Forks**: 430 · **Open issues**: 1,598 · **Contributors**: 121
+- **Stars**: 10,171 · **Forks**: 430 · **Open issues**: 1,598 · **Contributors**: 121
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 20 | 10 | 0 | 1 | 14 |
-| last60d | 2026-10-23 | 2 | 27 | 10 | 3 | 2 | 32 |
-| 90d | 2026-09-23 | 3 | 42 | 13 | 4 | 3 | 48 |
-| last180d | 2026-06-25 | 6 | 78 | 16 | 11 | 6 | 91 |
-| 360d | 2025-12-27 | 13 | 167 | 20 | 30 | 8 | 180 |
-| last720d | 2025-01-01 | 24 | 245 | 20 | 80 | 42 | 270 |
+| 30d | 2026-11-23 | 1 | 19 | 10 | 0 | 1 | 14 |
+| last60d | 2026-10-24 | 2 | 27 | 10 | 3 | 2 | 32 |
+| 90d | 2026-09-24 | 3 | 42 | 13 | 4 | 3 | 48 |
+| last180d | 2026-06-26 | 6 | 78 | 16 | 11 | 6 | 91 |
+| 360d | 2025-12-28 | 13 | 167 | 20 | 30 | 8 | 180 |
+| last720d | 2025-01-02 | 24 | 245 | 20 | 80 | 42 | 270 |
 
 ## Release assets
 
@@ -80,15 +80,6 @@ Lowest-scoring checks:
 | [tilt.0.38.0.web-assets.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.web-assets.tar.gz) | 1.2 MiB | `native/unknown` |
 | [tilt.0.38.0.windows.x86_64.zip](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.windows.x86_64.zip) | 32.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **16** distros on [repology.org](https://repology.org/project/tilt). **3** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.38.0` | ✅ latest |
-| Nix unstable | `0.37.7` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tilt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +89,4 @@ Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:50:30Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:30Z._
