@@ -1,9 +1,45 @@
+- repo: pkgsrc_2026_3
+  srcname: devel/tilt
+  binname: tilt
+  visiblename: devel/tilt
+  version: 0.36.3
+  origversion: 0.36.3nb13
+  status: outdated
+  summary: Microservice development environment tool
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: pkgsrc_current
+  srcname: devel/tilt
+  binname: tilt
+  visiblename: devel/tilt
+  version: 0.36.3
+  origversion: 0.36.3nb14
+  status: outdated
+  summary: Microservice development environment tool
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - devel
+- repo: vaur
+  srcname: tilt-bin
+  binname: tilt-bin
+  visiblename: tilt-bin
+  version: 0.38.0
+  origversion: 0.38.0-2
+  status: newest
+  summary: Local Kubernetes development with no stress
+  maintainers:
+    - dodogta@aur
+  licenses:
+    - Apache-2.0
 - repo: aur
   srcname: tilt-bin
   binname: tilt-bin
   visiblename: tilt-bin
   version: 0.38.0
-  origversion: 0.38.0-1
+  origversion: 0.38.0-2
   status: newest
   summary: Local Kubernetes development with no stress
   maintainers:
@@ -148,39 +184,3 @@
     - pkgsrc-users@netbsd.org
   categories:
     - devel
-- repo: pkgsrc_2026_3
-  srcname: devel/tilt
-  binname: tilt
-  visiblename: devel/tilt
-  version: 0.36.3
-  origversion: 0.36.3nb13
-  status: outdated
-  summary: Microservice development environment tool
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: pkgsrc_current
-  srcname: devel/tilt
-  binname: tilt
-  visiblename: devel/tilt
-  version: 0.36.3
-  origversion: 0.36.3nb14
-  status: outdated
-  summary: Microservice development environment tool
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - devel
-- repo: vaur
-  srcname: tilt-bin
-  binname: tilt-bin
-  visiblename: tilt-bin
-  version: 0.38.0
-  origversion: 0.38.0-1
-  status: newest
-  summary: Local Kubernetes development with no stress
-  maintainers:
-    - dodogta@aur
-  licenses:
-    - Apache-2.0
