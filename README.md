@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.38.0` (2026-12-05)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-28
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 10,175 · **Forks**: 433 · **Open issues**: 1,599 · **Contributors**: 121
+- **Stars**: 10,175 · **Forks**: 434 · **Open issues**: 1,599 · **Contributors**: 121
 
 ## Totals (cumulative)
 
-- **Releases**: 268 · **Merged PRs**: 4985 · **Open PRs**: 23 · **Closed issues**: 1103 · **Open issues**: 496 · **Commits**: 5152
+- **Releases**: 268 · **Merged PRs**: 4986 · **Open PRs**: 24 · **Closed issues**: 1103 · **Open issues**: 496 · **Commits**: 5153
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 14 | 8 | 0 | 2 | 11 |
-| last60d | 2026-10-29 | 2 | 28 | 13 | 3 | 3 | 30 |
-| 90d | 2026-09-29 | 3 | 41 | 15 | 4 | 4 | 43 |
-| last180d | 2026-07-01 | 6 | 76 | 19 | 10 | 7 | 89 |
-| 360d | 2026-01-02 | 13 | 168 | 23 | 29 | 9 | 180 |
-| last720d | 2025-01-07 | 23 | 243 | 23 | 79 | 42 | 266 |
+| 30d | 2026-11-29 | 1 | 15 | 9 | 0 | 2 | 12 |
+| last60d | 2026-10-30 | 2 | 29 | 14 | 3 | 3 | 31 |
+| 90d | 2026-09-30 | 3 | 42 | 16 | 4 | 4 | 44 |
+| last180d | 2026-07-02 | 6 | 77 | 19 | 10 | 7 | 90 |
+| 360d | 2026-01-03 | 13 | 169 | 24 | 29 | 9 | 181 |
+| last720d | 2025-01-08 | 23 | 244 | 24 | 79 | 42 | 267 |
 
 ## Release assets
 
@@ -80,15 +80,6 @@ Lowest-scoring checks:
 | [tilt.0.38.0.web-assets.tar.gz](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.web-assets.tar.gz) | 1.2 MiB | `native/unknown` |
 | [tilt.0.38.0.windows.x86_64.zip](https://github.com/tilt-dev/tilt/releases/download/v0.38.0/tilt.0.38.0.windows.x86_64.zip) | 32.2 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **17** distros on [repology.org](https://repology.org/project/tilt). **4** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.38.0` | ✅ latest |
-| Nix unstable | `0.37.7` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `tilt` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -98,4 +89,4 @@ Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:27:55Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:18:36Z._
