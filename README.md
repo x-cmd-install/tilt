@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 268 · **Merged PRs**: 4988 · **Open PRs**: 28 · **Closed issues**: 1103 · **Open issues**: 496 · **Commits**: 5155
+- **Releases**: 268 · **Merged PRs**: 4988 · **Open PRs**: 27 · **Closed issues**: 1103 · **Open issues**: 496 · **Commits**: 5155
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 1 | 12 | 11 | 0 | 2 | 14 |
-| last60d | 2026-11-02 | 2 | 31 | 18 | 3 | 3 | 33 |
-| 90d | 2026-10-03 | 2 | 41 | 20 | 4 | 4 | 46 |
-| last180d | 2026-07-05 | 5 | 78 | 23 | 10 | 6 | 92 |
-| 360d | 2026-01-06 | 13 | 169 | 28 | 29 | 9 | 183 |
-| last720d | 2025-01-11 | 23 | 246 | 28 | 79 | 42 | 269 |
+| 30d | 2026-12-03 | 1 | 12 | 11 | 0 | 2 | 14 |
+| last60d | 2026-11-03 | 2 | 31 | 18 | 3 | 3 | 33 |
+| 90d | 2026-10-04 | 2 | 41 | 20 | 4 | 4 | 46 |
+| last180d | 2026-07-06 | 5 | 78 | 22 | 10 | 6 | 92 |
+| 360d | 2026-01-07 | 13 | 169 | 27 | 29 | 9 | 183 |
+| last720d | 2025-01-12 | 23 | 246 | 27 | 79 | 42 | 269 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for tilt lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:51:45Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T06:09:39Z._
